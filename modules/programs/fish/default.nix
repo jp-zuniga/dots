@@ -9,11 +9,9 @@
     shellAbbrs = {
       ale = "alejandra -q .";
       bm = "batman";
-      e = "cza";
-      ea = "cza -a";
-      el = "cza -al";
-      et = "cza -at";
-      er = "cza -atr";
+      e = "eza";
+      ea = "eza -a";
+      el = "eza -al";
 
       g = "git";
       ga = "git add";
@@ -45,7 +43,6 @@
       gu = "git restore";
       gus = "git restore --staged";
 
-      lines = "tokei --sort lines";
       try = "nix-shell --command fish -p";
     };
   };

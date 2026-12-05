@@ -3,9 +3,7 @@
     firewall.enable = true;
     networkmanager = {
       enable = true;
-      wifi = {
-        powersave = true;
-      };
+      wifi.powersave = true;
     };
 
     useDHCP = lib.mkDefault true;

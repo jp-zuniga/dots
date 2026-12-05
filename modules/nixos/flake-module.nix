@@ -7,7 +7,6 @@
     laptop = ./laptop.nix;
     net = ./net.nix;
     nix = ./nix.nix;
-    postgres = ./postgres.nix;
     services = ./services.nix;
     users = ./users.nix;
     wayland = ./wayland.nix;

@@ -1,4 +1,9 @@
-{users, ...}: {
+{
+  pkgs,
+  unstable,
+  users,
+  ...
+}: {
   advice = {
     addEmptyPathspec = false;
     addIgnoredFile = false;
@@ -31,8 +36,8 @@
   core = {
     autocrlf = "input";
     compression = 9;
-    editor = "code -r --wait > /dev/null 2>&1";
-    pager = "delta | $PAGER";
+    editor = "${unstable.zed-editor}/bin/zeditor --wait";
+    pager = "${pkgs.delta}/bin/delta | $PAGER";
     preloadIndex = true;
     whitespace = "error";
   };

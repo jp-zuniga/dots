@@ -7,11 +7,11 @@
     ./gtk
     ./starship
     ./sunsetr
-    ./vscode
     ./yazi
 
     ./cursor.nix
     ./direnv.nix
+    ./docker.nix
     ./packages.nix
     ./prismlauncher.nix
     ./qbittorrent.nix

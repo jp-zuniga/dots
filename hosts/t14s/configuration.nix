@@ -28,6 +28,8 @@
   networking.hostName = "t14s";
   time.timeZone = "America/Managua";
 
+  services.logind.settings.Login.HandlePowerKey = "suspend";
+
   # - author: https://github.com/sioodmy
   # - source: https://github.com/sioodmy/dotfiles/blob/bef2621ebdf5fc37275e514590d83b5e520b8e72/hosts/calypso/default.nix
   #

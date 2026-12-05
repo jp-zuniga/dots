@@ -20,7 +20,7 @@
       valign = "center";
 
       dots_center = true;
-      dots_size = 0.1;
+      dots_size = 0.2;
       dots_spacing = 0.1;
 
       capslock_color = hyprColors.yellow;

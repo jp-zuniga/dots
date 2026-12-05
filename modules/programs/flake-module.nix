@@ -2,6 +2,7 @@
   flake.nixosModules = {
     cursor = ./cursor.nix;
     direnv = ./direnv.nix;
+    docker = ./docker.nix;
     eza = ./eza;
     firefox = ./firefox;
     fish = ./fish;
@@ -14,7 +15,6 @@
     starship = ./starship;
     steam = ./steam.nix;
     sunsetr = ./sunsetr;
-    vscode = ./vscode;
     yazi = ./yazi;
   };
 }

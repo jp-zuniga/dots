@@ -18,6 +18,8 @@ in ''
   hl.on(
     "hyprland.start",
     function()
+      hl.exec_cmd("dbus-update-activation-environment --systemd --all")
+      hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
       hl.exec_cmd("dunst")
       hl.exec_cmd("hypridle")
       hl.exec_cmd("sunsetr")
@@ -146,7 +148,7 @@ in ''
   hl.bind(mod .. " + Q", hl.dsp.window.close())
   hl.bind(mod .. " + U", hl.dsp.exec_cmd("dunstctl close-all"))
 
-  hl.bind(mod .. " + C", hl.dsp.exec_cmd("code"))
+  hl.bind(mod .. " + Z", hl.dsp.exec_cmd("zeditor"))
   hl.bind(mod .. " + F", hl.dsp.exec_cmd("firefox"))
   hl.bind(mod .. " + R", hl.dsp.exec_cmd(term .. " -e " .. shell .. " -c btop"))
   hl.bind(mod .. " + T", hl.dsp.exec_cmd(term))
@@ -155,14 +157,14 @@ in ''
   hl.bind(mod .. " + L", hl.dsp.exec_cmd("pidof hyprlock || hyprlock"))
   hl.bind(mod .. " + S", hl.dsp.exec_cmd("pidof " .. menu .. " || " .. menu .. " -show drun"))
 
-  hl.bind(mod .. " + SHIFT + B", hl.dsp.exec_cmd("pidof waybar || waybar"))
-  hl.bind(mod .. " + SHIFT + N", hl.dsp.exec_cmd("pidof bluetui || " .. term .. " -o 'font.size=16' -e " .. shell .. " -c bluetui"))
-  hl.bind(mod .. " + SHIFT + P", hl.dsp.exec_cmd("hyprctl reload"))
-  hl.bind(mod .. " + B", hl.dsp.exec_cmd("! pidof waybar || pkill waybar"))
-  hl.bind(mod .. " + N", hl.dsp.exec_cmd("pidof wifitui || " .. term .. " -o 'font.size=16' -e " .. shell .. " -c wifitui"))
+  hl.bind(mod .. " + SHIFT + B", hl.dsp.exec_cmd("pidof waybar || pkill waybar"))
+  hl.bind(mod .. " + SHIFT + N", hl.dsp.exec_cmd("pidof bluetui || " .. term .. " -e " .. shell .. " -c bluetui"))
+  hl.bind(mod .. " + SHIFT + P", hl.dsp.exec_cmd("pidof hyprpicker || hyprpicker"))
+  hl.bind(mod .. " + B", hl.dsp.exec_cmd("pidof waybar || pkill waybar"))
+  hl.bind(mod .. " + N", hl.dsp.exec_cmd("pidof wifitui || " .. term .. " -e " .. shell .. " -c wifitui"))
 
   hl.bind(mod .. " + M", hl.dsp.exec_cmd("focus"))
-  hl.bind(mod .. " + P", hl.dsp.exec_cmd("adjust-opacity -i"))  -- WARNING: duplicate mod+P
+  hl.bind(mod .. " + P", hl.dsp.exec_cmd("adjust-opacity -i"))
   hl.bind(mod .. " + O", hl.dsp.exec_cmd("adjust-opacity -d"))
   hl.bind(mod .. " + W", hl.dsp.exec_cmd("random-wall"))
 

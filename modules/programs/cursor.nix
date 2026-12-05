@@ -5,7 +5,7 @@
   ...
 }: {
   options.sys.cursor = lib.mkOption {
-    description = "Themed cursor package.";
+    description = "cursor!";
     type = lib.types.package;
   };
 
@@ -22,8 +22,6 @@
   in {
     environment.systemPackages = [cursor];
 
-    sys = {
-      inherit cursor;
-    };
+    sys = {inherit cursor;};
   };
 }

@@ -1,14 +1,12 @@
 {
+  pkgs,
   unstable,
   users,
   ...
 }: {
   programs.git = {
-    config = import ./git-conf.nix {inherit users;};
+    config = import ./git-conf.nix {inherit pkgs unstable users;};
     enable = true;
-    lfs.enable = true;
-    package = unstable.gitMinimal.override {
-      withManual = true;
-    };
+    package = unstable.gitMinimal.override {withManual = true;};
   };
 }

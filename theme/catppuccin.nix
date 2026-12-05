@@ -1,4 +1,3 @@
-# @ts: { cursorSize: number; lib: Lib | any; pkgs: Nixpkgs; variant?: string; }
 {
   cursorSize,
   lib,

@@ -6,10 +6,11 @@
     ./fonts.nix
     ./net.nix
     ./nix.nix
-    ./postgres.nix
     ./security.nix
     ./users.nix
     ./wayland.nix
     ./xdg.nix
   ];
+
+  services.gnome.gnome-keyring.enable = true;
 }

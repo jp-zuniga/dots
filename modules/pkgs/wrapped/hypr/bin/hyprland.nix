@@ -11,9 +11,10 @@
     name = "hyprland-wrapped";
     paths = [hyprland];
     postBuild = ''
-      rm -f $out/bin/Hyprland $out/bin/hyprland
+      rm -f $out/bin/{H,h}yprland
 
-      makeWrapper ${hyprland}/bin/Hyprland $out/bin/hyprland --add-flags "--config ${conf}"
+      makeWrapper ${hyprland}/bin/hyprland $out/bin/hyprland --add-flags "--config ${conf}"
+      makeWrapper ${hyprland}/bin/Hyprland $out/bin/Hyprland --add-flags "--config ${conf}"
     '';
   };
 in

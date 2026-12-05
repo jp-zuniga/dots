@@ -16,9 +16,7 @@
     format = "$directory$git_branch$git_status $character ";
 
     palette = "colors";
-    palettes = {
-      inherit (theme) colors;
-    };
+    palettes = {inherit (theme) colors;};
 
     character = {
       error_symbol = "[■](bold fg:red)";

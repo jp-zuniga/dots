@@ -1,12 +1,6 @@
 {pkgs, ...}: {
   boot = {
-    bootspec.enable = true;
     consoleLogLevel = 0;
-    initrd = {
-      verbose = false;
-      systemd.enable = true;
-    };
-
     kernelPackages = pkgs.linuxPackages_latest;
     kernelParams = [
       "rd.systemd.show_status=false"

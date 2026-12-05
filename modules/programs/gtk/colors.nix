@@ -1,4 +1,3 @@
-# @ts: { theme: { variant: string, colors: Record<string, string>, cursor: { size: number, hypr: { name: string, package: Derivation, }, x: { name: string,package: Derivation, }, }, gtk: { name: string, package: Derivation, } } }
 {theme, ...}: let
   inherit (theme) colors;
 in ''
