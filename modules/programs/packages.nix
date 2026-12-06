@@ -41,7 +41,9 @@ in {
       pkgs.discord
       pkgs.hyprpicker
       pkgs.hyprshot
+      pkgs.gcc
       pkgs.go
+      pkgs.gopls
       pkgs.libnotify
       pkgs.microfetch
       pkgs.mpv
